@@ -1,0 +1,7 @@
+// ── ENCHAÎNER DEUX LIENS ────────────────────────
+// Quels clients ont acheté les mêmes produits qu'Alice ?
+// 2 liens dans les deux sens (ANY) : Alice → produit → autre client.
+FOR u IN 2..2 ANY "users/alice" bought
+  FILTER u._id != "users/alice"          // on retire Alice elle-même
+  RETURN DISTINCT u.name
+

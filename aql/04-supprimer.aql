@@ -1,0 +1,4 @@
+// ── CRUD · 4/4 · SUPPRIMER ───────────────────────────────────
+// On retire Eve de la collection.
+REMOVE "eve" IN users
+

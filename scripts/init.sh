@@ -12,6 +12,7 @@ run "arangosh $AUTH --javascript.execute-string '
   if (db._databases().includes(\"demo\")) db._dropDatabase(\"demo\");
   db._createDatabase(\"demo\"); db._useDatabase(\"demo\");
   db._create(\"users\"); db._create(\"products\"); db._createEdgeCollection(\"bought\");
+  require(\"@arangodb/general-graph\")._create(\"achats\", [{ collection: \"bought\", from: [\"users\"], to: [\"products\"] }]);
   print(\"collections : \" + db._collections().filter(c => !c.name().startsWith(\"_\")).map(c => c.name()));
 '"
 

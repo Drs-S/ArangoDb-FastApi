@@ -1,0 +1,6 @@
+// ── FILTRER ET TRIER ─────────────────────────────
+// Les clients de plus de 25 ans, du plus jeune au plus âgé.
+FOR u IN users
+  FILTER u.age > 25
+  SORT u.age
+  RETURN u.name

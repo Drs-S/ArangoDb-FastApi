@@ -1,0 +1,5 @@
+// ── SUIVRE LE LIEN À L'ENVERS ───────────────────
+// Qui a acheté la souris ? Mêmes arêtes, lues dans l'autre sens (INBOUND).
+FOR u IN INBOUND "products/souris" bought
+  RETURN u.name
+

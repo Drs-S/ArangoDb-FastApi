@@ -1,0 +1,4 @@
+// ── CRUD · 3/4 · MODIFIER ────────────────────────────────────
+// On change uniquement l'âge d'Eve ; les autres champs ne bougent pas.
+UPDATE "eve" WITH { age: 23 } IN users
+
