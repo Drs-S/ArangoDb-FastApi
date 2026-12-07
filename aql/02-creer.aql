@@ -1,0 +1,4 @@
+// ── CRUD · 2/4 · CRÉER ───────────────────────────────────────
+// On ajoute Eve. Pas de schéma à déclarer : un document JSON suffit.
+INSERT { _key: "eve", name: "Eve", age: 22 } INTO users
+

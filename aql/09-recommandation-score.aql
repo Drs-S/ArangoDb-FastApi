@@ -1,0 +1,10 @@
+// ── RECOMMANDER À ALICE ──
+// Alice → ses produits → clients qui les ont aussi achetés → LEURS autres produits.
+// En SQL : 4 jointures. Ici : un parcours de 3 liens.
+// Plus un produit est atteint par de chemins différents, plus il est pertinent (score).
+FOR p IN 3..3 ANY "users/alice" bought
+  FILTER p._key NOT IN ["clavier", "souris"]   // ce qu'Alice a déjà
+  COLLECT produit = p.name WITH COUNT INTO score
+  SORT score DESC
+  RETURN { produit, score }
+

@@ -1,0 +1,4 @@
+// ── UN NOUVEL ACHAT CHANGE LA RECOMMANDATION ─────
+// Bob achète le casque : une arête de plus, rien d'autre à recalculer.
+INSERT { _from: "users/bob", _to: "products/casque" } INTO bought
+

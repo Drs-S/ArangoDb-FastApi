@@ -1,0 +1,4 @@
+// ── CRUD · 1/4 · LIRE ────────────────────────────────────────
+// Tous les clients de la collection "users".
+FOR u IN users
+  RETURN u

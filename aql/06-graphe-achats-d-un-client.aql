@@ -1,0 +1,6 @@
+// ── SUIVRE UN LIEN ──────────────────────────────
+// Qu'a acheté Alice ? On part d'elle et on suit les arêtes "bought"
+// dans le sens client → produit (OUTBOUND).
+FOR p IN OUTBOUND "users/alice" bought
+  RETURN p.name
+
